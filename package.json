@@ -1,0 +1,28 @@
+{
+  "name": "notion-meeting-exporter",
+  "version": "1.0.0",
+  "description": "Browser extension to download meeting summaries and transcripts from Notion pages",
+  "scripts": {
+    "start": "web-ext run --source-dir=.",
+    "start:firefox": "web-ext run --source-dir=. --target=firefox-desktop",
+    "start:chromium": "web-ext run --source-dir=. --target=chromium",
+    "lint": "web-ext lint --source-dir=."
+  },
+  "keywords": [
+    "notion",
+    "export",
+    "meeting",
+    "notes",
+    "browser-extension"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "docx": "^9.5.1",
+    "turndown": "^7.2.2"
+  },
+  "devDependencies": {
+    "canvas": "^3.2.0",
+    "web-ext": "^9.1.0"
+  }
+}
